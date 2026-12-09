@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat Ari Pengada Clayrynez & Carlvynner</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Segoe UI',sans-serif;background:#fff0f6;color:#5a3a4a;overflow-x:hidden}
+  .poster{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;background:linear-gradient(180deg,#bfe9ff 0%,#ffd6e8 50%,#ffffff 100%)}
+  .poster h1{font-size:26px;color:#e05a9a;margin:5px 0;line-height:1.2}
+  .poster h2{font-size:16px;margin:0;color:#4aa8de;letter-spacing:2px}
+  .poster-foto{width:300px;max-width:90vw;height:380px;object-fit:cover;border-radius:25px;border:6px solid white;box-shadow:0 15px 30px rgba(224,90,154,0.25);margin:15px 0}
+  .info-box{background:white;padding:12px 18px;border-radius:18px;box-shadow:0 8px 20px rgba(0,0,0,0.08);width:300px;max-width:90vw}
+  .info-box p{margin:6px 0;font-size:15px;font-weight:600}
+  .info-box span{color:#e05a9a}
+  .btn{margin-top:18px;background:linear-gradient(90deg,#4aa8de,#ff7eb6);color:white;border:none;padding:14px 28px;border-radius:30px;font-size:16px;font-weight:bold;cursor:pointer;box-shadow:0 8px 20px rgba(255,126,182,0.4)}
+  .btn2{background:white;color:#e05a9a;border:2px solid #ff9ec6;padding:10px 20px;border-radius:30px;font-weight:bold;cursor:pointer;margin-top:10px}
+  #buku{display:none;padding:20px 10px 40px;max-width:480px;margin:auto}
+  .page{display:none;background:white;border-radius:20px;padding:18px;box-shadow:0 15px 35px rgba(224,90,154,0.15);min-height:520px;animation:masuk .5s ease;border-top:6px solid #bfe9ff}
+  .page.pink{border-top:6px solid #ffb3d1}
+  .page.active{display:block}
+  @keyframes masuk{from{opacity:0;transform:rotateY(15deg) translateX(20px)}to{opacity:1;transform:rotateY(0) translateX(0)}}
+  .page img{width:100%;height:280px;object-fit:cover;border-radius:15px}
+  .page h3{color:#e05a9a;text-align:center;margin:12px 0 5px}
+  .page.blue h3{color:#4aa8de}
+  .page p{text-align:center;font-size:15px;line-height:1.6}
+  .umur{display:inline-block;background:#ffd6e8;padding:4px 14px;border-radius:20px;font-weight:bold;font-size:13px;color:#e05a9a}
+  .umur.blue{background:#bfe9ff;color:#2a7ab5}
+  .nav{display:flex;justify-content:space-between;margin-top:15px}
+  .nav button{background:linear-gradient(90deg,#4aa8de,#ff7eb6);color:white;border:none;padding:11px 22px;border-radius:25px;font-weight:bold;cursor:pointer}
+  .nav button:disabled{opacity:.4}
+  .dots{text-align:center;margin-top:10px;color:#e05a9a;font-size:13px}
+  .akhir{background:linear-gradient(180deg,#dff3ff,#ffe6f0,#fff);text-align:center}
+  .akhir h2{color:#e05a9a;line-height:1.4}
+  .akhir p{font-size:16px;line-height:1.7;color:#5a3a4a}
+  .confetti{font-size:28px;letter-spacing:5px}
+</style>
+</head>
+<body>
+
+<audio id="lagu" loop autoplay>
+  <source src="happybirthday.mp3" type="audio/mpeg">
+</audio>
+
+<!-- POSTER -->
+<div class="poster" id="poster">
+  <h2>✨ SELAMAT ARI PENGADA ✨</h2>
+  <h1>Clayrynez Marxiedella Dunggau<br><span style="font-size:18px;color:#4aa8de">&</span><br>Carlvynner Macxievier Ising</h1>
+  <img class="poster-foto" src="images/poster.jpg" alt="Clayrynez dan Carlvynner">
+  <div class="info-box">
+    <p>📅 <span>26 DEC 2026 (RABU)</span></p>
+    <p>⏰ <span>7.30 PM</span></p>
+    <p>📍 <span>Rumah Imba , Melugu Quarry A</span></p>
+  </div>
+  <button class="btn" onclick="bukaBuku()">📖 Buka Ucapan 🎂</button>
+  <button class="btn2" onclick="mainLagu()">▶️ Play Lagu</button>
+</div>
+
+<!-- BUKU -->
+<div id="buku">
+  <h2 style="text-align:center;color:#e05a9a">📖 Buku Kenangan Seduai 📖</h2>
+  <div class="book-wrap">
+
+    <div class="page blue active">
+      <span class="umur blue">Carlvynner Baru Lahir 💙</span>
+      <h3>Si Bongsu Baru Keluar!</h3>
+      <img src="images/bongsu-baby.jpg" alt="Carlvynner baru lahir">
+      <p>Baru lahir, masih merah-merah, masih tidur je kerja dia 😆<br>Masa tok lah paling comel, semua orang rebut nak pegang!</p>
+    </div>
+
+    <div class="page pink">
+      <span class="umur">Clayrynez Masa Kecik 💖</span>
+      <h3>Kakak Masa Kecik Dulu</h3>
+      <img src="images/kakak-baby.jpg" alt="Clayrynez kecik">
+      <p>Masa tok kakak agi mit, agi comel, belum jadi kakak lagi 🥰</p>
+    </div>
+
+    <div class="page">
+      <span class="umur blue">Seduai Sama-Sama 💖💙</span>
+      <h3>Makin Besai, Makin Rapat</h3>
+      <img src="gambar tuan baru ada.jpg" alt="Bersama">
+      <p>Banyak kenangan seduai dah cipta sama-sama. Ketawa sama, main sama, membesar sama-sama 🥰</p>
+    </div>
+
+    <div class="page pink">
+      <span class="umur">Clayrynez - 10 Taun 💖</span>
+      <h3>Udah 10 Taun!</h3>
+      <img src="bajik 2.jpg" alt="Clayrynez">
+      <p>Diatu udah besai, udah 10 taun! Dah pandai, dah rajin, dah jadi kakak yang baik 💖</p>
+    </div>
+
+    <div class="page blue">
+      <span class="umur blue">Carlvynner - 6 Taun 💙</span>
+      <h3>Udah 6 Taun!</h3>
+      <img src="FB_IMG_1764988704045.jpg" alt="Carlvynner">
+      <p>Si bongsu udah 6 taun! Makin pandai, makin manis, makin kuat ngacau kakak dia 😆💙</p>
+    </div>
+
+    <div class="page akhir">
+      <div class="confetti">🎂🎉💙🎈🎊💖</div>
+      <h2>Selamat Ari Pengada ke-10 taun nuju Clayrynez Marxiedella Dunggau , piak mega nuju Carlvynner Macxievier Ising ti udah manggai 6 taun💖!</h2>
+      <p>Nadai sampi bukai , Minta petara ngemata ke seduai ba sekula , gerai selalu , mending jaku apai indai , mujur dalam pengidup lalu nyadi anak ti mereti!!</p>
+      <h2>SELAMAT ARI PENGADA RETA BEREGA MAMY NGAY DADY!!!🥳💕</h2>
+      <div class="confetti">💖💙🎂🎉🥳</div>
+      <p style="font-size:13px;color:#e05a9a">- Mamy Ngay Daddy Sayang Seduai Selalu -</p>
+    </div>
+
+  </div>
+  <div class="nav">
+    <button id="prevBtn" onclick="tukarPage(-1)">⬅ Sebelum</button>
+    <button id="nextBtn" onclick="tukarPage(1)">Seterusnya ➡</button>
+  </div>
+  <div class="dots" id="dots">Muka Surat 1 / 6</div>
+  <div style="text-align:center;margin-top:15px"><button class="btn2" onclick="balikPoster()">⬅ Balik ke Poster</button></div>
+</div>
+
+<script>
+  let current = 0;
+  const pages = document.querySelectorAll('.page');
+  const lagu = document.getElementById('lagu');
+  function mainLagu(){ lagu.play().catch(()=>{}); }
+  document.addEventListener('click', ()=>{ lagu.play().catch(()=>{}); });
+  function bukaBuku(){ document.getElementById('poster').style.display='none'; document.getElementById('buku').style.display='block'; mainLagu(); window.scrollTo(0,0); }
+  function balikPoster(){ document.getElementById('buku').style.display='none'; document.getElementById('poster').style.display='flex'; }
+  function tukarPage(arah){
+    pages[current].classList.remove('active');
+    current += arah;
+    if(current < 0) current = 0;
+    if(current >= pages.length) current = pages.length-1;
+    pages[current].classList.add('active');
+    document.getElementById('dots').textContent = 'Muka Surat ' + (current+1) + ' / ' + pages.length;
+    document.getElementById('prevBtn').disabled = (current===0);
+    document.getElementById('nextBtn').disabled = (current===pages.length-1);
+    window.scrollTo(0,0);
+  }
+  tukarPage(0);
+</script>
+</body>
+</html>
