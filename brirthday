@@ -40,7 +40,7 @@
 <body>
 
 <audio id="lagu" loop autoplay>
-  <source src="happybirthday.mp3" type="audio/mpeg">
+  <source src="birthday song.mp3" type="audio/mpeg">
 </audio>
 
 <!-- POSTER -->
@@ -70,28 +70,28 @@
     </div>
 
     <div class="page pink">
-      <span class="umur">Clayrynez Masa Kecik 💖</span>
+      <span class="">Clayrynez Masa Kecik 💖</span>
       <h3>Kakak Masa Kecik Dulu</h3>
       <img src="images/kakak-baby.jpg" alt="Clayrynez kecik">
       <p>Masa tok kakak agi mit, agi comel, belum jadi kakak lagi 🥰</p>
     </div>
 
     <div class="page">
-      <span class="umur blue">Seduai Sama-Sama 💖💙</span>
+      <span class="">Seduai Sama-Sama 💖💙</span>
       <h3>Makin Besai, Makin Rapat</h3>
       <img src="gambar tuan baru ada.jpg" alt="Bersama">
       <p>Banyak kenangan seduai dah cipta sama-sama. Ketawa sama, main sama, membesar sama-sama 🥰</p>
     </div>
 
     <div class="page pink">
-      <span class="umur">Clayrynez - 10 Taun 💖</span>
+      <span class="">Clayrynez - 10 Taun 💖</span>
       <h3>Udah 10 Taun!</h3>
       <img src="bajik 2.jpg" alt="Clayrynez">
       <p>Diatu udah besai, udah 10 taun! Dah pandai, dah rajin, dah jadi kakak yang baik 💖</p>
     </div>
 
     <div class="page blue">
-      <span class="umur blue">Carlvynner - 6 Taun 💙</span>
+      <span class="w">Carlvynner - 6 Taun 💙</span>
       <h3>Udah 6 Taun!</h3>
       <img src="FB_IMG_1764988704045.jpg" alt="Carlvynner">
       <p>Si bongsu udah 6 taun! Makin pandai, makin manis, makin kuat ngacau kakak dia 😆💙</p>
