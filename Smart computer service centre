@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Computer Service Centre</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; }
+        header, footer { background: lightblue; text-align: center; padding: 15px; }
+        nav { background: #d9d9d9; text-align: center; padding: 10px; }
+        nav a { text-decoration: none; color: black; font-weight: bold; margin: 0 10px; }
+        main { padding: 20px; max-width: 900px; margin: auto; }
+        table, th, td { border: 1px solid black; border-collapse: collapse; }
+        table { width: 85%; margin-top: 10px; }
+        th { background: lightblue; text-align: center; padding: 10px; }
+        td { padding: 8px; }
+        img { max-width: 300px; height: auto; display: block; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Smart Computer Service Centre</h1>
+        <p>Your Trusted Computer Technician</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> | 
+        <a href="#services">Services</a> | 
+        <a href="#price">Price</a> | 
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <h2 id="home">Welcome to Our Website</h2>
+        <p>We provide computer repair and maintenance services.</p>
+        <!-- Pastikan fail gambar berada di folder yang sama -->
+        <img src="logo-CJK.jpeg" alt="Computer repair service">
+        <hr>
+
+        <h2 id="services">Our Services</h2>
+        <ul>
+            <li>Computer Repair</li>
+            <li>Windows Installation</li>
+            <li>Hardware Troubleshooting</li>
+            <li>Computer Maintenance</li>
+        </ul>
+
+        <h3>Service Procedure</h3>
+        <ol>
+            <li>Register your computer</li>
+            <li>Computer diagnosis</li>
+            <li>Repair and maintenance</li>
+            <li>Testing</li>
+        </ol>
+        <hr>
+
+        <h2 id="price">Service Price List</h2>
+        <table>
+            <tr>
+                <th>No.</th>
+                <th>Service</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td style="text-align: center;">1</td>
+                <td>Computer Diagnosis</td>
+                <td>RM30</td>
+            </tr>
+            <tr>
+                <td style="text-align: center;">2</td>
+                <td>Windows Installation</td>
+                <td>RM50</td>
+            </tr>
+            <tr>
+                <td style="text-align: center;">3</td>
+                <td>Computer Cleaning</td>
+                <td>RM40</td>
+            </tr>
+        </table>
+    </main>
+
+    <footer id="contact">
+        <p>Smart Computer Service Centre<br>Sarikei, Sarawak<br>Email: example@example.com</p>
+        <p>&copy; 2026 Smart Computer Service Centre</p>
+    </footer>
+
+</body>
+</html>
